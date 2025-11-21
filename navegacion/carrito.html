@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Carrito de Compras</title>
+    <style>
+        /* CSS BÁSICO PARA EL LAYOUT DE DOS COLUMNAS */
+        .carrito-container {
+            display: flex; 
+            gap: 25px; 
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .productos-list {
+            flex-grow: 2; 
+        }
+        .resumen-orden {
+            flex-grow: 1; 
+            min-width: 300px; 
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+            align-self: flex-start; 
+        }
+        /* Estilos para productos dinámicos */
+        .producto-item {
+            display: flex; 
+            align-items: center;
+            border: 1px solid #eee;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+            background-color: white;
+            justify-content: space-between;
+        }
+        .producto-detalle {
+            flex-grow: 1; 
+            margin-right: 15px;
+        }
+        .producto-precio {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #333;
+            min-width: 80px; 
+            text-align: right;
+        }
+        .acciones button {
+            background: none;
+            border: none;
+            color: red;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+        .resumen-orden h3 span {
+            float: right;
+            color: #0088ff;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="carrito-container">
+        
+        <div class="productos-list">
+            <h2>Productos en tu Carrito</h2>
+            <div id="lista-productos-dinamica">
+                </div>
+            <p id="carrito-vacio" style="display:none; text-align:center;">
+                Tu carrito está vacío. ¡Empieza a comprar!
+            </p>
+        </div>
+
+        <aside class="resumen-orden">
+            <h2>Resumen de tu Compra</h2>
+            <div id="resumen-detalle">
+                <p>Subtotal (<span id="total-items">0</span> productos): <span id="subtotal">$0</span></p>
+                <p>Costo de Envío: <span>$10.000</span></p>
+                <hr>
+                <h3>Total: <span id="total-final">$10.000</span></h3>
+            </div>
+            <button class="btn-checkout">Continuar Compra</button>
+        </aside>
+
+    </section>
+
+<script>
+    // CÓDIGO JAVASCRIPT ABAJO
+</script>
+
+</body>
+</html>
